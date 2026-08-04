@@ -1,11 +1,9 @@
-# Class Vibe legal site (legacy host)
+# Class Vibe legal site
 
-**Canonical public URLs** (ClassVibe org):
+Live (GitHub Pages):
 
-- https://classvibe.github.io/privacy/
-- https://classvibe.github.io/terms/
-- https://classvibe.github.io/support/
+- https://jrawl004.github.io/class-vibe-legal/privacy/
+- https://jrawl004.github.io/class-vibe-legal/terms/
+- https://jrawl004.github.io/class-vibe-legal/support/
 
-This repo (`jrawl004/class-vibe-legal`) is kept so old App Store / bookmark links keep working via redirects.
-
-Source of truth for content lives in the Class Vibe app repo under `docs/github-pages-site/`, published with `Scripts/publish-classvibe-pages.sh`.
+Preferred future host: `https://classvibe.github.io/*` via `ClassVibe/classvibe.github.io` once the ClassVibe org Owner publishes Pages.
